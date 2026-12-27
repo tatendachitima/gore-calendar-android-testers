@@ -7,7 +7,7 @@
 
 ## Visual preview
 
-The screenshots below are from the tester builds using the built-in sample week. No real planner data is shown.
+The Android screenshots below are from the 0.1.25 tester build using its built-in sample week. No real planner data is shown.
 
 <table>
   <tr>
@@ -72,17 +72,31 @@ gore-planner
 
 The fresh `.deb` setup runs as your normal desktop user, creates a private hub database, keys, vault copy (`~/GoreVaultCopy`) and device token, and leaves any existing hub setup untouched. First setup needs internet once for the hub's Python packages. See `LINUX_TESTER_GUIDE.md` for portable install, Google OAuth (your own client, read-only by default) and optional Tailscale.
 
+### Linux preview
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/linux-today.png" width="380" alt="Gore Linux Today view"><br><sub><b>Today</b> — tasks, habits and timeline</sub></td>
+    <td align="center"><img src="docs/screenshots/linux-year.png" width="380" alt="Gore Linux Year timeline"><br><sub><b>Year</b> — big events at a glance</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/linux-inbox.png" width="380" alt="Gore Linux Inbox with undated tasks"><br><sub><b>Inbox</b> — undated tasks only</sub></td>
+    <td align="center">&nbsp;</td>
+  </tr>
+</table>
+
 ## What this test is
 
-- **Local only.** No account, sign-in, cloud sync or hub connection. Everything stays on the device.
-- **No calendar or task connections yet.** Google Calendar, Microsoft/Outlook, Notion, Google Tasks, Todoist and similar connections are planned after this usability round. The app says so on first launch.
-- **What works:** Today, Week, Month and Year views; Capture for tasks and events; Inbox (undated tasks only) and Someday; Routines; Habits; Goals and milestones; time blocks; home-screen widgets; reminders; backup export/import; automatic on-device recovery copy; first-launch tour.
-- **Install:** Android 8.0 or newer. Allow install from the browser or Files app if prompted, and choose **Install anyway** if Play Protect warns about an unknown build.
-- **Keep your data safe:** Settings → Data → Export saves a backup. Uninstalling removes local data.
+- **Android test build is local only.** No account, sign-in, cloud sync or hub connection on fresh Android installs. Everything stays on the device.
+- **Linux test build includes a private local hub.** No account or remote server; the hub runs on your computer at `127.0.0.1:8787`. Google Calendar is optional and read-only if you set it up with your own OAuth client.
+- **Not built yet:** Microsoft/Outlook, Notion, Google Tasks, Todoist and similar connections. On Android, Google Calendar and the other connections are planned after this usability round.
+- **What works:** Today, Week, Month and Year views; Capture for tasks and events; Inbox (undated tasks only) and Someday; Routines; Habits; Goals and milestones; time blocks; home-screen widgets (Android); reminders; backup export/import; first-launch tour.
+- **Android install:** Android 8.0 or newer. Allow install from the browser or Files app if prompted, and choose **Install anyway** if Play Protect warns about an unknown build.
+- **Keep your data safe:** Settings → Data → Export saves a backup. Uninstalling the Android app removes local data; on Linux, hub data and the vault copy stay under your home folder unless you remove them.
 
 ## First launch
 
-Tap **Start using Gore**, then follow the short tour or skip it. Replay it from **Settings → General → Walkthrough → Show again**. Task details open behind **Details**; **Mark complete** closes the task window.
+On Android, tap **Start using Gore**, then follow the short tour or skip it. On Linux, follow or skip the desktop tour. Replay the tour from **Settings → General → Walkthrough → Show again**. Task details open behind **Details**; **Mark complete** closes the task window.
 
 ## Feedback
 
