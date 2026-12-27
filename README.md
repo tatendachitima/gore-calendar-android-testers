@@ -2,12 +2,12 @@
 
 **Gore** is a personal planner for tasks, events, habits, routines and goals. This repository holds the public tester downloads for Android and Linux. Anyone with the link can view and download them — no GitHub account is needed.
 
-**[Download the latest Android tester build](https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.29-testers)**  
-**[Download the Linux tester build](https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.3.34-linux-testers)**
+**[Download the latest Android tester build](https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.30-testers)**  
+**[Download the Linux tester build](https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.3.35-linux-testers)**
 
 ## Visual preview
 
-The Android and Linux screenshots below are from the 0.1.29 and 0.3.34 tester builds using their built-in sample week plus demo birthday entries. No real planner data is shown.
+The Android and Linux screenshots below are from the 0.1.30 and 0.3.35 tester builds using their built-in sample week plus demo birthday entries. No real planner data is shown.
 
 <table>
   <tr>
@@ -28,7 +28,7 @@ The Android and Linux screenshots below are from the 0.1.29 and 0.3.34 tester bu
   <tr>
     <td align="center"><img src="docs/screenshots/10-month-tray.png" width="250" alt="Gore Month view with a No day yet tray showing a parked task and event"><br><sub><b>No day yet</b> — parked in a month</sub></td>
     <td align="center"><img src="docs/screenshots/11-month-only-task.png" width="250" alt="Task details with month-only and Set date controls"><br><sub><b>Month only</b> — give it a date later</sub></td>
-    <td align="center"><img src="docs/screenshots/12-birthday-today.png" width="250" alt="Gore Today view with the collapsible Birthday card showing a celebration and upcoming birthday"><br><sub><b>Birthdays</b> — celebrate today and count down</sub></td>
+    <td align="center"><img src="docs/screenshots/12-birthday-today.png" width="250" alt="Gore Today view with the collapsible Birthday card showing only today's birthday"><br><sub><b>Birthdays</b> — today only</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="docs/screenshots/13-birthday-capture.png" width="250" alt="Gore Capture with the Birthday template, date and optional birth year"><br><sub><b>Birthday template</b> — name, date, optional year</sub></td>
@@ -39,15 +39,15 @@ The Android and Linux screenshots below are from the 0.1.29 and 0.3.34 tester bu
 
 ## Current Android test build
 
-**Gore Android 0.1.29 — local tester build** (pre-release)
+**Gore Android 0.1.30 — local tester build** (pre-release)
 
-- Download page: https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.29-testers
-- APK: `gore-android-0.1.29.apk` (Android 8.0+, versionCode 29, signed release build)
-- SHA-256: `a63052f63ffe706fbb5e0cff5c9cecc20bc0509aeb769759bc1786fb31a74c3b`
+- Download page: https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.30-testers
+- APK: `gore-android-0.1.30.apk` (Android 8.0+, versionCode 30, signed release build)
+- SHA-256: `c35f4464a25e9f8533c6bf7d38afed7fba4b47307d68050f7078a90cb77daa32`
 - Tester guide: `TESTER_GUIDE.md` (attached to the release)
 - Checksums: `SHA256SUMS.txt`
-- Single download: `gore-android-0.1.29-tester-kit.zip` (APK, guide, release notes, checksums)
-- Earlier builds (`v0.1.28-testers`, `v0.1.27-testers`, `v0.1.26-testers`, `v0.1.25-testers`, `v0.1.21-testers`, `v0.1.18-testers`) remain available.
+- Single download: `gore-android-0.1.30-tester-kit.zip` (APK, guide, release notes, checksums)
+- Earlier builds (`v0.1.29-testers`, `v0.1.28-testers`, `v0.1.27-testers`, `v0.1.26-testers`, `v0.1.25-testers`, `v0.1.21-testers`, `v0.1.18-testers`) remain available.
 
 Verify the download before installing:
 
@@ -55,45 +55,43 @@ Verify the download before installing:
 sha256sum -c SHA256SUMS.txt
 ```
 
-### What is new in 0.1.29
+### What is new in 0.1.30
 
-- **Birthday template in Capture:** choose the **Birthday** chip under Template. Gore switches to Event, all day, repeats every year, stays in Gore and hides Time, Duration and Calendar controls. Add a name, birthday date and optional birth year; the live preview reads like “every year on 15 March · turns 64 · stays in Gore”, and the button becomes **Add birthday**.
-- **Fun collapsible Birthday cards in every view:** Today shows a celebratory row for today's birthday (“Happy birthday, Mum!” / “Turns 64 today”) and upcoming birthdays with countdowns. Week has **Birthdays this week**, Month has **Birthdays · December 2026**, and Year has **Birthdays in 2026**. Each card folds open or closed, remembers the choice, and adds cake and rose/gold accents to pills, day lines and Year bars. Birthday pills are not draggable.
-- **Year → Add big event Birthday template:** tick **Birthday template** to replace Ends, Repeat and Calendar with one Birthday date and optional birth year. It is mutually exclusive with month-only parking and saves locally with Undo.
-- **Birthday Event details:** dedicated editor for date and optional birth year, a static **Gore · Local** calendar, and no Repeat/Park controls. Delete with **Remove event** and Undo.
+- **Birthday cards stay in their own view period:** Today now shows only birthdays on today's date, and hides the card when nobody has a birthday today. Week lists only birthdays this week, Month only this month, and Year lists every birthday in that year. Row caps are gone, so nothing is hidden behind “+N more”.
+- **Birthday templates, cards and details (from 0.1.29):** Capture has a **Birthday** chip and Year → Add big event has a **Birthday template**. Birthdays are local Gore all-day events that repeat every year, with an optional birth year shown as “turns N”. Today celebrates today's birthdays; Week, Month and Year have fold-away cards and cake/rose-gold accents. Event details has a dedicated birthday date/birth-year editor, and birthdays are never sent to Google.
 - **Also included from 0.1.28:** drag scheduling for tasks and events with mouse/pen; month-only parking with Month's **No day yet** tray and **Set date**; refreshed paper/ink date, time and month pickers; repeats, event colours, Year bars, undated-only Inbox and full-page Settings.
-- **Limits:** birthdays are local all-day events with a fixed yearly repeat and are not sent to Google. Birth year is optional and only used for “turns N”; there is no contacts list, custom repeat rule, per-occurrence edit or special reminder. A 29 February birthday appears on 28 February in the Birthday cards in non-leap years. Drag needs a mouse or pen; finger dragging is not enabled, so touch users use month-only, **Set date** and the task time-block controls. Read-only, recurring and Google-linked events cannot be parked month-only; multi-day all-day events do not convert to timed by dragging. Repeats are open-ended for now (no "ends on" or "after N times" picker) and editing a repeat changes the whole series. On this local-only build Google connections come after testing.
-- Installing 0.1.29 over 0.1.28, 0.1.27, 0.1.26, 0.1.25, 0.1.21 or 0.1.18 keeps your planner data.
+- **Limits:** birthdays are local all-day events with a fixed yearly repeat and are not sent to Google. Today lists only birthdays on the displayed day; Week, Month and Year list every birthday in their own period with no row cap. Birth year is optional and only used for “turns N”; there is no contacts list, custom repeat rule, per-occurrence edit or special reminder. A 29 February birthday appears on 28 February in the Birthday cards in non-leap years. Drag needs a mouse or pen; finger dragging is not enabled, so touch users use month-only, **Set date** and the task time-block controls. Read-only, recurring and Google-linked events cannot be parked month-only; multi-day all-day events do not convert to timed by dragging. Repeats are open-ended for now (no "ends on" or "after N times" picker) and editing a repeat changes the whole series. On this local-only build Google connections come after testing.
+- Installing 0.1.30 over 0.1.29, 0.1.28, 0.1.27, 0.1.26, 0.1.25, 0.1.21 or 0.1.18 keeps your planner data.
 
 ## Linux test build
 
-**Gore Linux 0.3.34** (pre-release) — desktop app plus its own private local hub.
+**Gore Linux 0.3.35** (pre-release) — desktop app plus its own private local hub.
 
-- Download page: https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.3.34-linux-testers
-- Combined package (recommended): `gore-planner_0.3.34_all.deb` — app + local hub setup on `http://127.0.0.1:8787`
-- Portable app: `gore-planner-0.3.34-linux.tar.gz`
+- Download page: https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.3.35-linux-testers
+- Combined package (recommended): `gore-planner_0.3.35_all.deb` — app + local hub setup on `http://127.0.0.1:8787`
+- Portable app: `gore-planner-0.3.35-linux.tar.gz`
+- `.deb` SHA-256: `a8af0c1fc712c2e45b521a49ae62f18b79a1e0cddfa28e04f707e43d45fb522d`
+- `.tar.gz` SHA-256: `27bf6d161a8c282479fddce6f5f44e47525f90ad3d5a7f72a84a246a4afa99af`
 - Tester guide: `LINUX_TESTER_GUIDE.md` (attached to the release)
 - Checksums: `SHA256SUMS.txt`
-- Single download: `gore-linux-0.3.34-tester-kit.zip`
-- Earlier Linux builds (`v0.3.33-linux-testers`, `v0.3.32-linux-testers`, `v0.3.31-linux-testers`, `v0.3.30-linux-testers`) remain available.
+- Single download: `gore-linux-0.3.35-tester-kit.zip`
+- Earlier Linux builds (`v0.3.34-linux-testers`, `v0.3.33-linux-testers`, `v0.3.32-linux-testers`, `v0.3.31-linux-testers`, `v0.3.30-linux-testers`) remain available.
 
 Quick start on Ubuntu 24.04 / a Debian-like desktop:
 
 ```sh
-sudo apt install ./gore-planner_0.3.34_all.deb
+sudo apt install ./gore-planner_0.3.35_all.deb
 gore-planner
 ```
 
 The fresh `.deb` setup runs as your normal desktop user, creates a private hub database, keys, vault copy (`~/GoreVaultCopy`) and device token, and leaves any existing hub setup untouched. First setup needs internet once for the hub's Python packages. See `LINUX_TESTER_GUIDE.md` for portable install, optional Google Calendar setup and known limits.
 
-### What is new in 0.3.34
+### What is new in 0.3.35
 
-- **Birthday template in Capture:** choose the **Birthday** chip to switch to a local all-day event that repeats every year. Add a name, birthday date and optional birth year; the live preview reads like “every year on 15 March · turns 64 · stays in Gore”, and the button becomes **Add birthday**.
-- **Collapsible Birthday cards in every view:** Today shows a celebratory row for today's birthday and upcoming birthdays with countdowns; Week, Month and Year get their own fold-away Birthday card with a saved open/closed choice. Month day lines, Week pills and Year bars get cake and rose/gold accents; the Year hover card includes the age.
-- **Year → Add big event Birthday template:** tick **Birthday template** to hide Ends, Repeat and Calendar and show one Birthday date and optional birth year. It is mutually exclusive with month-only parking and saves locally with Undo.
-- **Birthday Event details:** dedicated editor for date and optional birth year with a static **Gore · Local** calendar and no Repeat/Park controls. Remove with **Remove event** and Undo.
+- **Birthday cards stay in their own view period:** Today now shows only birthdays on today's date, and hides the card when nobody has a birthday today. Week lists only birthdays this week, Month only this month, and Year lists every birthday in that year. Row caps are gone, so nothing is hidden behind “+N more”.
+- **Birthday templates, cards and details (from 0.3.34):** Capture has a **Birthday** template chip and Year → Add big event has a **Birthday template** checkbox. Birthdays are local Gore all-day events that repeat every year, with an optional birth year shown as “turns N”. Today celebrates today's birthdays; Week, Month and Year have fold-away cards and cake/rose-gold accents; Event details has a dedicated birthday date/birth-year editor. Birthdays are never sent to Google or other providers, and the local hub validates `isBirthday` and optional `birthYear`.
 - **Also included from 0.3.33:** drag scheduling (due-task cards to Today timeline, month-only parking, Month tray and **Set date**), refreshed paper/ink date, time and month pickers, repeats, event colours, Year bars, undated-only Inbox and full-page Settings.
-- **Limits:** birthdays are local Gore all-day events with a fixed yearly repeat and are not sent to Google or other providers. Birth year is optional and only used to show “turns N”; there is no contacts list, custom repeat rule or per-occurrence edit. A 29 February birthday appears on 28 February in the Birthday cards in non-leap years. Birthday bars on Year cannot be dragged. Drag scheduling uses a mouse or pen (not touch). Google writes remain off by default, so a repeat on a Google-connected event is stored locally until writes are enabled. Repeats are open-ended for now (no "ends on" or "after N times" picker) and changes apply to the whole series; unsupported Google rules stay read-only.
+- **Limits:** birthdays are local Gore all-day events with a fixed yearly repeat and are not sent to Google or other providers. Today lists only birthdays on the displayed day; Week, Month and Year list every birthday in their own period with no row cap. Birth year is optional and only used to show “turns N”; there is no contacts list, custom repeat rule or per-occurrence edit. A 29 February birthday appears on 28 February in the Birthday cards in non-leap years. Birthday bars on Year cannot be dragged. Drag scheduling uses a mouse or pen (not touch). Google writes remain off by default, so a repeat on a Google-connected event is stored locally until writes are enabled. Repeats are open-ended for now (no "ends on" or "after N times" picker) and changes apply to the whole series; unsupported Google rules stay read-only.
 
 ### Linux preview
 
@@ -129,7 +127,7 @@ The fresh `.deb` setup runs as your normal desktop user, creates a private hub d
 - **Android test build is local only.** No account, sign-in, cloud sync or hub connection on fresh Android installs. Everything stays on the device.
 - **Linux test build includes a private local hub.** No account or remote server; the hub runs on your computer at `127.0.0.1:8787`. Google Calendar is optional and read-only if you set it up with your own OAuth client.
 - **Not built yet:** Microsoft/Outlook, Notion, Google Tasks, Todoist and similar connections. On Android, Google Calendar and the other connections are planned after this usability round.
-- **What works:** Today, Week, Month and Year views; Capture for tasks, timed events, all-day events and birthdays; collapsible Birthday cards; recurring events; drag scheduling with mouse/pen; month-only parking for tasks and local events; restyled date/time/month pickers; event colours; Inbox (undated tasks only) and Someday; Routines; Habits; Goals and milestones; time blocks; home-screen widgets (Android); reminders; backup export/import; first-launch tour.
+- **What works:** Today, Week, Month and Year views; Capture for tasks, timed events, all-day events and birthdays; period-scoped collapsible Birthday cards; recurring events; drag scheduling with mouse/pen; month-only parking for tasks and local events; restyled date/time/month pickers; event colours; Inbox (undated tasks only) and Someday; Routines; Habits; Goals and milestones; time blocks; home-screen widgets (Android); reminders; backup export/import; first-launch tour.
 - **Android install:** Android 8.0 or newer. Allow install from the browser or Files app if prompted, and choose **Install anyway** if Play Protect warns about an unknown build.
 - **Keep your data safe:** Settings → Data → Export saves a backup. Uninstalling the Android app removes local data; on Linux, hub data and the vault copy stay under your home folder unless you remove them.
 
@@ -139,7 +137,7 @@ On Android, tap **Start using Gore**, then follow the short tour or skip it. On 
 
 ## Feedback
 
-Send short notes, screenshots or a voice message about what felt useful, what was confusing, anything that broke (device, screen, what you tapped), how birthdays felt across Today/Week/Month/Year, how drag scheduling, month-only parking and the refreshed date/time pickers felt, and which connection you want first. Please do not send full backup files or sensitive personal information.
+Send short notes, screenshots or a voice message about what felt useful, what was confusing, anything that broke (device, screen, what you tapped), how birthdays felt across Today/Week/Month/Year (Today today only, Week/Month/Year in their period), how drag scheduling, month-only parking and the refreshed date/time pickers felt, and which connection you want first. Please do not send full backup files or sensitive personal information.
 
 ## Notes
 
