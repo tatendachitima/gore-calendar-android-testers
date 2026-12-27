@@ -2,11 +2,11 @@
 
 **Gore** is a personal planner for tasks, events, habits, routines and goals. This repository holds the local-only Android test build for our usability round. Anyone with the link can view and download it — no GitHub account is needed.
 
-**[Download the latest tester build](https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.18-testers)**
+**[Download the latest tester build](https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.21-testers)**
 
 ## Visual preview
 
-The screenshots below are from the 0.1.18 Android build using its built-in sample week. No real planner data is shown.
+The screenshots below are from the 0.1.21 Android build using its built-in sample week. No real planner data is shown.
 
 <table>
   <tr>
@@ -23,20 +23,26 @@ The screenshots below are from the 0.1.18 Android build using its built-in sampl
 
 ## Current test build
 
-**Gore Android 0.1.18 — local tester build** (pre-release)
+**Gore Android 0.1.21 — local tester build** (pre-release)
 
-- Download page: https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.18-testers
-- APK: `gore-android-0.1.18.apk` (Android 8.0+, versionCode 18, signed release build)
-- SHA-256: `21d679a849f4b9ee4a410c2a8d975991cc74d08f88a6f93745e1d84fe600c782`
+- Download page: https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.21-testers
+- APK: `gore-android-0.1.21.apk` (Android 8.0+, versionCode 21, signed release build)
+- SHA-256: `117b1528c42f87518d463a060ac5d7fc7ceca1cf46e71b333f3696d0095853f3`
 - Tester guide: `TESTER_GUIDE.md` (attached to the release)
 - Checksums: `SHA256SUMS.txt`
-- Single download: `gore-android-0.1.18-tester-kit.zip` (APK, guide, release notes, checksums)
+- Single download: `gore-android-0.1.21-tester-kit.zip` (APK, guide, release notes, checksums)
 
 Verify the download before installing:
 
 ```sh
 sha256sum -c SHA256SUMS.txt
 ```
+
+## What is new in 0.1.21
+
+- **Deck-style paper motion:** moving forward brings the next card up from the bottom edge like a card off a deck; going back slides the top card down. Dialogs and phone sheets follow the same vertical movement, and the rail/top bar stay still.
+- **A little more paper texture:** the grain on cards, sheets and calendar surfaces is slightly stronger.
+- Installing 0.1.21 over 0.1.18 keeps your existing planner data.
 
 ## What this test is
 
