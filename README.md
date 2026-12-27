@@ -1,12 +1,13 @@
-# Gore for Android — local tester builds
+# Gore — tester builds for Android and Linux
 
-**Gore** is a personal planner for tasks, events, habits, routines and goals. This repository holds the local-only Android test build for our usability round. Anyone with the link can view and download it — no GitHub account is needed.
+**Gore** is a personal planner for tasks, events, habits, routines and goals. This repository holds the public tester downloads for Android and Linux. Anyone with the link can view and download them — no GitHub account is needed.
 
-**[Download the latest tester build](https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.21-testers)**
+**[Download the latest Android tester build](https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.25-testers)**  
+**[Download the Linux tester build](https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.3.30-linux-testers)**
 
 ## Visual preview
 
-The screenshots below are from the 0.1.21 Android build using its built-in sample week. No real planner data is shown.
+The screenshots below are from the tester builds using the built-in sample week. No real planner data is shown.
 
 <table>
   <tr>
@@ -19,18 +20,24 @@ The screenshots below are from the 0.1.21 Android build using its built-in sampl
     <td align="center"><img src="docs/screenshots/05-task-details.png" width="250" alt="Gore task window with collapsible Details"><br><sub><b>Task details</b> — collapsed behind Details</sub></td>
     <td align="center"><img src="docs/screenshots/06-local-sync.png" width="250" alt="Gore Settings Sync showing local only"><br><sub><b>Local only</b> — connections after testing</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/07-year.png" width="250" alt="Gore Year view with month sections and sample events"><br><sub><b>Year</b> — big events, milestones and goal dates</sub></td>
+    <td align="center"><img src="docs/screenshots/08-inbox.png" width="250" alt="Gore Inbox with three fresh undated tasks"><br><sub><b>Inbox</b> — undated tasks only</sub></td>
+    <td align="center">&nbsp;</td>
+  </tr>
 </table>
 
-## Current test build
+## Current Android test build
 
-**Gore Android 0.1.21 — local tester build** (pre-release)
+**Gore Android 0.1.25 — local tester build** (pre-release)
 
-- Download page: https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.21-testers
-- APK: `gore-android-0.1.21.apk` (Android 8.0+, versionCode 21, signed release build)
-- SHA-256: `117b1528c42f87518d463a060ac5d7fc7ceca1cf46e71b333f3696d0095853f3`
+- Download page: https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.1.25-testers
+- APK: `gore-android-0.1.25.apk` (Android 8.0+, versionCode 25, signed release build)
+- SHA-256: `2809813bfb4ffa1db2f1c577bb04f70c4498c095e77f2a280f9c0c4883065e57`
 - Tester guide: `TESTER_GUIDE.md` (attached to the release)
 - Checksums: `SHA256SUMS.txt`
-- Single download: `gore-android-0.1.21-tester-kit.zip` (APK, guide, release notes, checksums)
+- Single download: `gore-android-0.1.25-tester-kit.zip` (APK, guide, release notes, checksums)
+- Earlier builds (`v0.1.21-testers`, `v0.1.18-testers`) remain available.
 
 Verify the download before installing:
 
@@ -38,17 +45,38 @@ Verify the download before installing:
 sha256sum -c SHA256SUMS.txt
 ```
 
-## What is new in 0.1.21
+### What is new in 0.1.25
 
-- **Deck-style paper motion:** moving forward brings the next card up from the bottom edge like a card off a deck; going back slides the top card down. Dialogs and phone sheets follow the same vertical movement, and the rail/top bar stay still.
-- **A little more paper texture:** the grain on cards, sheets and calendar surfaces is slightly stronger.
-- Installing 0.1.21 over 0.1.18 keeps your existing planner data.
+- **Year overview:** a 12-month map of big events, multi-day trips, milestones and goal target dates, with Add big event, filters and month jump. Open it from the More menu on phones or the Year button in Month.
+- **Inbox is for fresh, undated tasks:** once an Inbox task gets a date (even without a time), it leaves the Inbox and appears on Today and its day in Week/Month. Clear the date to bring it back.
+- **Settings is a full page:** searchable with sticky tabs. On local-only test builds, Integrations remains hidden until after testing.
+- Installing 0.1.25 over an earlier test build keeps your planner data.
+
+## Linux test build
+
+**Gore Linux 0.3.30** (pre-release) — desktop app plus its own private local hub.
+
+- Download page: https://github.com/tatendachitima/gore-calendar-android-testers/releases/tag/v0.3.30-linux-testers
+- Combined package (recommended): `gore-planner_0.3.30_all.deb` — app + local hub setup on `http://127.0.0.1:8787`
+- Portable app: `gore-planner-0.3.30-linux.tar.gz`
+- Tester guide: `LINUX_TESTER_GUIDE.md` (attached to the release)
+- Checksums: `SHA256SUMS.txt`
+- Single download: `gore-linux-0.3.30-tester-kit.zip`
+
+Quick start on Ubuntu 24.04 / a Debian-like desktop:
+
+```sh
+sudo apt install ./gore-planner_0.3.30_all.deb
+gore-planner
+```
+
+The fresh `.deb` setup runs as your normal desktop user, creates a private hub database, keys, vault copy (`~/GoreVaultCopy`) and device token, and leaves any existing hub setup untouched. First setup needs internet once for the hub's Python packages. See `LINUX_TESTER_GUIDE.md` for portable install, Google OAuth (your own client, read-only by default) and optional Tailscale.
 
 ## What this test is
 
 - **Local only.** No account, sign-in, cloud sync or hub connection. Everything stays on the device.
 - **No calendar or task connections yet.** Google Calendar, Microsoft/Outlook, Notion, Google Tasks, Todoist and similar connections are planned after this usability round. The app says so on first launch.
-- **What works:** Today, Week and Month views; Capture for tasks and events; Inbox and Someday; Routines; Habits; Goals and milestones; time blocks; home-screen widgets; reminders; backup export/import; automatic on-device recovery copy; first-launch tour.
+- **What works:** Today, Week, Month and Year views; Capture for tasks and events; Inbox (undated tasks only) and Someday; Routines; Habits; Goals and milestones; time blocks; home-screen widgets; reminders; backup export/import; automatic on-device recovery copy; first-launch tour.
 - **Install:** Android 8.0 or newer. Allow install from the browser or Files app if prompted, and choose **Install anyway** if Play Protect warns about an unknown build.
 - **Keep your data safe:** Settings → Data → Export saves a backup. Uninstalling removes local data.
 
@@ -62,6 +90,6 @@ Send short notes, screenshots or a voice message about what felt useful, what wa
 
 ## Notes
 
-- The APK and tester guide contain no personal data, backups, secrets or signing keys. Source code is not published here.
+- The APK, Linux packages and tester guides contain no personal data, backups, secrets or signing keys. Source code is not published here.
 - Testers do not need a GitHub account to download from this public repository.
 - To close access at the end of the round, change the repository back to private or remove the release. That does not delete data already on testers' devices.
